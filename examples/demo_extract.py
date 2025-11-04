@@ -3,7 +3,7 @@ from doclayout import extract_layout
 
 
 def run_demo():
-    # Point to the PDF in the examples folder
+    # Point PDF in the examples folder
     input_path = Path("examples") / "sample.pdf"
 
     layout = extract_layout(input_path)
