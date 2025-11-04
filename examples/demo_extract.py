@@ -12,7 +12,6 @@ def run_demo():
     print("Tables:", len(layout.tables))
     print("Figures:", len(layout.figures))
 
-    # Save full JSON
     out_path = Path("examples") / "layout.json"
     out_path.write_text(layout.to_json(indent=2), encoding="utf-8")
     print(f"Saved JSON to {out_path}")
